@@ -1,0 +1,12 @@
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/icudtl.dat
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/flutter_windows.dll
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/url_launcher_windows_plugin.dll
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.json
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+C:/AplicacionesFlutter2025/reloj_app/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag

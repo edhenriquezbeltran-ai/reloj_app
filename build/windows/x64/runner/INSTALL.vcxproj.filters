@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\AplicacionesFlutter2025\reloj_app\build\windows\x64\CMakeFiles\f43e8abfc1536f228f7ee6c771dd3987\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2A60104A-6C98-3AD7-B2D2-C963E1879094}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

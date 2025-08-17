@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\AplicacionesFlutter2025\reloj_app\build\windows\x64\CMakeFiles\7e5ee862f98df429acf2d85e7b3066a6\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\AplicacionesFlutter2025\reloj_app\build\windows\x64\CMakeFiles\ecb247b2509969598c1cffce26686d1a\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\AplicacionesFlutter2025\reloj_app\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\AplicacionesFlutter2025\reloj_app\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2A60104A-6C98-3AD7-B2D2-C963E1879094}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
